@@ -1,0 +1,161 @@
+@extends('backend.layout.layout')
+
+@section('content')
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-md-12 mb-4 mt-5">
+                        <form action="" method="POST">
+                            <div class="row">
+                                <div class="col-auto mb-3">
+                                    <button type="button" class="btn btn-outline-secondary"
+                                        style="border-color:#DCDCDC;padding: 12px 0 12px 0; width: 160px;border-color:#00B4D3;border-radius:12px;color:#00B4D3;font-weight:600">Back</button>
+                                    <button type="submit" class="btn btn-primary"
+                                        style="padding: 12px 0 12px 0; width: 160px;">Download</button>
+                                </div>
+                            </div>
+
+                            <div class="tab-content mb-1" id="pills-tabContent">
+
+                                <div class="tab-pane fade active show" id="teacher-app" role="tabpanel"
+                                    aria-labelledby="teacher-app-tab">
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3" style="overflow: hidden;">
+                                            <div class="needs-validation">
+
+
+                                                <div class="form-row mb-3">
+                                                    <div class="col-md-12 mb-3">
+                                                        <label for="student" class="student">Teahcers</label>
+                                                        <select class="form-control" name="student" id="student">
+                                                            <option value="">
+                                                                Ahmed
+                                                            </option>
+                                                        </select>
+                                                    </div>
+
+                                                    <div class="col-md-12 mb-3">
+                                                        <label for="date">Date</label>
+                                                        <div class="input-group">
+                                                            <input type="text" class="form-control drgpicker"
+                                                                id="date" name="S_Date" value="04/24/2020"
+                                                                aria-describedby="button-addon2">
+                                                            <div class="input-group-append">
+                                                                <div class="input-group-text" id="button-addon-date"><span
+                                                                        class="fe fe-calendar fe-16 mx-2"></span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-12 mb-3">
+                                                        <label for="signature">Signature</label>
+                                                        <div class="input-group">
+                                                            <input type="text" class="form-control" id="signature" name="signature">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-12 mb-3">
+                                                        <label for="logo">Logo</label>
+                                                        <div class="form-group">
+                                                            <div class="fallback">
+                                                                <input name="logo" id="logo" type="file"
+                                                                    class="dropify">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 mb-3 d-flex justify-content-start" style="overflow: hidden;">
+                                            <a href="#">
+                                                <img src="{{asset('certificate/cert1.png')}}" class="imgCard" alt="">
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+@endsection
+<style>
+    .nav-fill .nav-item {
+        flex: 0 !important;
+        margin: 10px;
+    }
+
+    .nav-pills .nav-item .active {
+        background-color: #00B4D3 !important;
+        border-color: #00B4D3 !important;
+        border-radius: 12px !important;
+        padding: 10px 22px 10px 22px !important;
+        width: 160px !important;
+        color: #FFF !important;
+    }
+
+    .nav-pills .nav-link {
+        background-color: #F2F2F2 !important;
+        border: 1px solid #00B4D3 !important;
+        border-radius: 12px !important;
+        padding: 10px 22px 10px 22px !important;
+        width: 160px !important;
+        color: #00B4D3 !important;
+    }
+
+    .needs-validation {
+        background-color: #FFF;
+        padding: 8px 25px;
+        border-radius: 12px;
+        margin-bottom: 2rem;
+        font-weight: 600;
+        color: #2A2A2A;
+    }
+
+    .imgCard {
+        width: 100%;
+        height: 436px;
+        object-fit: contain;
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: #F2F2F2 !important;
+    }
+
+    .form-control {
+        width: 100% !important;
+        height: 56px !important;
+        border-radius: 12px !important;
+    }
+    .drgpicker {
+        border-top-right-radius: 0 !important;
+        border-bottom-right-radius: 0 !important;
+        border-top-left-radius: 12px !important;
+        border-bottom-left-radius: 12px !important;
+    }
+    #button-addon-date {
+        border-top-right-radius: 12px !important;
+        border-bottom-right-radius: 12px !important;
+    }
+
+    .needs-validation label {
+        color: #7A7A7A;
+    }
+
+    select {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url('{{ asset('asset/assets/images/arrow-circle-right.png') }}');
+        background-repeat: no-repeat;
+        background-position: right center;
+        padding-right: 20px;
+    }
+    .imgCard {
+        width: 429px;
+        height: 304px;
+        object-fit: contain;
+    }
+</style>

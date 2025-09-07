@@ -1,0 +1,125 @@
+.conversation-default {
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    padding-left: 0 !important;
+    padding-right: calc(256px + 16px) !important;
+    color: var(--slate-400);
+}
+.conversation {
+    background-color: var(--slate-100);
+    height: 100%;
+    padding-left: 0 !important;
+    padding-right: 256px !important;
+    display: none;
+}
+.conversation-top {
+    padding: 8px 16px;
+    background-color: var(--white);
+    display: flex;
+    align-items: center;
+    border-top-right-radius: 0 !important;
+    border-top-left-radius: 12px !important;
+}
+.content-sidebar {
+    width: 256px;
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 12px !important;
+    /* left: 64px; */
+}
+.content-sidebar {
+    border-right: 0 !important;
+    border-left: 1px solid #DCDCDC;
+}
+.conversation-user-status::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: var(--slate-300);
+    border-radius: 50%;
+    vertical-align: middle;
+    display: inline-block;
+    margin-right: 0 !important;
+    margin-left: 4px;
+}
+.conversation-user-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 0 !important;
+    margin-left: 4px;
+}
+.conversation-item.me .conversation-item-box {
+    margin-left: 0 !important;
+    margin-right: unset;
+}
+.conversation-item-box {
+    max-width: 720px;
+    position: relative;
+    margin-left: 0 !important;
+    margin-right: auto;
+}
+.conversation-item.me .conversation-item-text {
+    margin-right: unset !important;
+    margin-left: 32px !important;
+}
+.conversation-item-text{
+    margin-left: 0 !important;
+}
+.conversation-item.me .conversation-item-dropdown {
+    right: unset !important;
+    left: 0 !important;
+}
+.conversation-item-dropdown .show {
+    right: unset !important;
+}
+.conversation-item-dropdown .show i {
+    margin-left: 0 !important;
+    margin-right: 3.5rem !important;
+}
+.conversation-form-record{
+    right: unset !important;
+    left: 16px !important;
+}
+.conversation-form-submit i {
+    transform: rotate(180deg);
+}
+.chat-content .dropdown-toggle {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+#append_messages {
+    display: none; /* Initially hidden */
+    background-color: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+#append_messages.active {
+    display: block; /* Show when active */
+}
+.rtl #message_form {
+    position: absolute;
+    left: 19px;
+    right: 256px;
+    bottom: 1px;
+}
+.rtl #append_messages{
+    padding:0;
+}
+.rtl .conversation-top {
+    padding: 8px 16px;
+    background-color: #FFF;
+    display: flex;
+    align-items: center;
+    /* border-top-right-radius: 12px !important; */
+    border-top-left-radius: 0 !important;
+}
